@@ -1,0 +1,30 @@
+{
+  "status": "approved",
+  "fields": {
+    "vendor_name": "Kestrel Print GmbH",
+    "vendor_tax_id": "DE 812 334 019",
+    "invoice_number": "KP-55871",
+    "issue_date": "2026-11-12",
+    "due_date": "2026-12-12",
+    "currency": "EUR",
+    "po_number": null,
+    "bill_to": "Acme Retail GmbH",
+    "subtotal": 2280.0,
+    "tax": 433.2,
+    "total": 2713.2,
+    "line_items": [
+      {
+        "description": "Product catalogue print run",
+        "quantity": 2500,
+        "unit_price": 0.84,
+        "amount": 2100.0
+      },
+      {
+        "description": "Design proof and setup",
+        "quantity": 1,
+        "unit_price": 180.0,
+        "amount": 180.0
+      }
+    ]
+  }
+}

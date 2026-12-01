@@ -1,0 +1,30 @@
+{
+  "status": "needs_review",
+  "fields": {
+    "vendor_name": "Bluefin Logistics LLC",
+    "vendor_tax_id": "84-2219034",
+    "invoice_number": "BL-7731",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "currency": "USD",
+    "po_number": null,
+    "bill_to": "Acme Retail Inc.",
+    "subtotal": 3940.0,
+    "tax": 0.0,
+    "total": 4040.0,
+    "line_items": [
+      {
+        "description": "Container freight LA to Austin",
+        "quantity": 2,
+        "unit_price": 1850.0,
+        "amount": 3700.0
+      },
+      {
+        "description": "Fuel surcharge",
+        "quantity": 1,
+        "unit_price": 240.0,
+        "amount": 240.0
+      }
+    ]
+  }
+}

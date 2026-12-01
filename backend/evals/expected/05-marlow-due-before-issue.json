@@ -1,0 +1,24 @@
+{
+  "status": "needs_review",
+  "fields": {
+    "vendor_name": "Marlow & Finch Consulting",
+    "vendor_tax_id": "GB 510 9983 22",
+    "invoice_number": "MF-0091",
+    "issue_date": "2026-11-28",
+    "due_date": "2026-10-28",
+    "currency": "GBP",
+    "po_number": "PO-90017",
+    "bill_to": "Acme Retail UK Ltd",
+    "subtotal": 2800.0,
+    "tax": 560.0,
+    "total": 3360.0,
+    "line_items": [
+      {
+        "description": "Process review workshop",
+        "quantity": 2,
+        "unit_price": 1400.0,
+        "amount": 2800.0
+      }
+    ]
+  }
+}

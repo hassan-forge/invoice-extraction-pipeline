@@ -1,0 +1,30 @@
+{
+  "status": "needs_review",
+  "fields": {
+    "vendor_name": "Oakridge Office Supply",
+    "vendor_tax_id": "GB 771 0042 15",
+    "invoice_number": null,
+    "issue_date": "2026-11-25",
+    "due_date": "2026-12-25",
+    "currency": "GBP",
+    "po_number": null,
+    "bill_to": "Acme Retail UK Ltd",
+    "subtotal": 886.0,
+    "tax": 177.2,
+    "total": 1063.2,
+    "line_items": [
+      {
+        "description": "Ergonomic chairs",
+        "quantity": 4,
+        "unit_price": 189.0,
+        "amount": 756.0
+      },
+      {
+        "description": "Desk lamps",
+        "quantity": 4,
+        "unit_price": 32.5,
+        "amount": 130.0
+      }
+    ]
+  }
+}

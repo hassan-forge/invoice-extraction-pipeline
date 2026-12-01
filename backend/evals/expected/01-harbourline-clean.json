@@ -1,0 +1,30 @@
+{
+  "status": "approved",
+  "fields": {
+    "vendor_name": "Harbourline Cloud Ltd",
+    "vendor_tax_id": "GB 304 5521 87",
+    "invoice_number": "HCL-2026-0412",
+    "issue_date": "2026-11-03",
+    "due_date": "2026-12-03",
+    "currency": "USD",
+    "po_number": "PO-88213",
+    "bill_to": "Acme Retail Inc.",
+    "subtotal": 1770.0,
+    "tax": 177.0,
+    "total": 1947.0,
+    "line_items": [
+      {
+        "description": "Managed Kubernetes cluster (Nov)",
+        "quantity": 1,
+        "unit_price": 1200.0,
+        "amount": 1200.0
+      },
+      {
+        "description": "Support hours",
+        "quantity": 6,
+        "unit_price": 95.0,
+        "amount": 570.0
+      }
+    ]
+  }
+}
