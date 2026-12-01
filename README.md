@@ -187,6 +187,32 @@ samples/                 Five made-up invoices, one per path through the pipelin
 scripts/make_samples.py  Regenerates them
 ```
 
+## Configuration
+
+Set in the environment or `.env` ([`.env.example`](.env.example)).
+
+| Variable | Default | What it does |
+|---|---|---|
+| `LLM_PROVIDER` | `fake` | `fake` (offline, sample layout only) or `openai` |
+| `OPENAI_API_KEY` / `OPENAI_MODEL` | `gpt-4o-mini` | OpenAI credentials and model |
+| `AUTO_APPROVE` | `true` | Approve invoices with zero issues without a person |
+| `AMOUNT_TOLERANCE` | `0.02` | Rounding allowed between subtotal + tax and the total |
+| `ALLOWED_CURRENCIES` | USD, EUR, GBP, CAD, AUD, AED, PKR | Anything else is an error |
+| `SLASH_DATE_ORDER` | `DMY` | How to read `03/04/2026` |
+| `EXPORT_WEBHOOK_URL` | | Where approved invoices are POSTed |
+| `DRY_RUN` | `true` | Record exports without sending them |
+| `API_TOKEN` | empty | Required as `X-API-Token` on every route except `/health` when set |
+| `MAX_UPLOAD_MB` | `10` | Largest file accepted |
+
+## Security
+
+- **Invoices are untrusted input.** The prompt tells the model to treat the document as data and ignore instructions inside it, and nothing the model returns is acted on without checks: every value has to be printed in the document and the numbers have to add up.
+- **No single step can pay a bad invoice.** Any error blocks approval. A reviewer can override, but has to write a reason, and the reason and their name are stored.
+- **The model's output is never overwritten.** Corrections are saved next to the original extraction, so you can always see what the model said and what a person changed.
+- **Uploads are limited.** File size, page count and type are checked; encrypted and scanned PDFs are refused with a reason; files are stored under a hash, not the name the sender chose.
+- **The API token stays on the server.** The review app adds `X-API-Token` in its own proxy, which only forwards the app's routes.
+- **Duplicates are caught.** The same file twice returns the first document, and the same vendor and invoice number in a different file is flagged as an error.
+
 ## What's deliberately not here
 
 - **OCR.** Scanned PDFs fail with "no text layer". Adding OCR (Textract, Azure Document Intelligence, or a vision model) is a step before extraction; every check after it stays the same.
