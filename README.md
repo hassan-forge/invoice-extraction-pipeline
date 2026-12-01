@@ -16,6 +16,12 @@ It comes in two parts: a **FastAPI backend** (ingest, extraction, checks, review
 
 <sub>Screenshots use the offline extractor and the five bundled sample invoices, so they run with no API key. On the right, the vendor's printed total is 100.00 more than the lines add up to; the check catches it and the field is outlined.</sub>
 
+### Walkthrough
+
+![Walkthrough of the app](docs/walkthrough.gif)
+
+<sub>A 20-second walkthrough: the five samples are processed, the invoice whose total does not add up is flagged, and a reviewer fills in a missing invoice number, re-runs the checks and approves.</sub>
+
 ## Features
 
 - [x] PDF and text upload, several at once, with size, page and file type limits
